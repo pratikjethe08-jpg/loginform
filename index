@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: pink;
+        }
+
+        .container {
+            width: 400px;
+            background: skycolor;
+            padding: 20px;
+            margin: auto;
+            margin-top: 50px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h2 {
+            text-align: center;
+            color: orange;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0;
+        }
+
+        .btn {
+            background: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: darkblue;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        Name:
+        <input type="text" placeholder="Enter your name" required>
+
+        Email:
+        <input type="email" placeholder="Enter your email" required>
+
+        Password:
+        <input type="password" required>
+
+        Gender:
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+
+        <br><br>
+
+        Course:
+        <select>
+            <option>Computer Engineering</option>
+            <option>Mechanical</option>
+            <option>Civil</option>
+		<option>Entc Engineering</option>
+		<option>Electrical Engineering</option>
+        </select>
+
+        Hobbies:
+        <input type="checkbox"> Reading
+        <input type="checkbox"> Sports
+	<input type="checkbox">Dancing
+	<input type=text" placeholder="Enter your hobby">
+        <br><br>
+
+        Address:
+        <input type="text" placeholder="Enter address">
+
+      
+	<h2 style-color:"blue">Previous year information</h2>
+	<input type="text" placeholder="Enter percentage">
+	<input type="text" placeholdder=school name">
+	<input type="text" placeholder="Enter your categeory">
+	  <input type="submit" value="Register" class="btn">
+
+    </form>
+
+</div>
+
+</body>
+</html>
